@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp" android:background="@drawable/widget_glass">
+    <TextView android:id="@+id/widgetTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Мой комплект" android:textColor="#171923" android:textSize="18sp" android:textStyle="bold"
+        android:gravity="center" android:paddingBottom="10dp"/>
+    <LinearLayout android:id="@+id/widgetItems" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"/>
+    <TextView android:id="@+id/widgetEdit" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="+ Настроить комплект" android:textColor="#343945" android:textSize="13sp"
+        android:gravity="center" android:paddingTop="8dp"/>
+</LinearLayout>
